@@ -32,7 +32,12 @@
 
 # Building Block View
 
-![ ](https://raw.githubusercontent.com/re-quest-team/request/dokumentation/Sprint-1/Sprint-1.png)
+![](https://raw.githubusercontent.com/re-quest-team/request/dokumentation/Sprint-1/Sprint-1.png)
 
-- 
+The next.js app has 6 key directories that are visible in the diagram above.
 
+The `pages` directory contains all the web pages that the user can access. Pages that should only be accessed while logged in have a `_middleware.ts` file in the respective directory.
+
+To access the API, which is defined in the `api` folder, you access `example.com/api/api-function`.
+
+The app will be split into two major parts: the studio part and the game part.
