@@ -1,4 +1,38 @@
-# Instructions and goals
+# Instruction and Goals
 
 ## Requirements overview
+
+![ ](https://raw.githubusercontent.com/re-quest-team/request/dokumentation/first-uml-sketches/Mi2-4/uml_anwendung.png) 
+
+## Quality goals
+
+1. Maintainability: System should be expandable
+2. Reliability: System should always be available
+3. Performance efficiency: System should work with a lot of users
+
+## Stakeholders
+
+- Software architects/developers
+  - want to build a MVP
+  - need to learn typescript/javascript
+  - want to pass software architecture course
+- Felix Erdmann 
+  - wants a MVP
+  - wants to motivate young people to visit a museum 
+- re:edu
+  - want to get a MVP to make a product out of it
+
+# Solution Strategy
+
+- Implement the webserver by using next.js in mostly [JSX](https://reactjs.org/docs/introducing-jsx.html)
+- using AWS Cognito and NextAuth.js for authentication 
+- using Amazon RDS and Prisma for the database
+- reliability -> using next.js, a very well established React framework
+- performance efficiency -> switching over to next.js serverless down the road allows the webserver to do little to no computation
+
+# Building Block View
+
+![ ](https://raw.githubusercontent.com/re-quest-team/request/dokumentation/Sprint-1/Sprint-1.png)
+
+- 
 
