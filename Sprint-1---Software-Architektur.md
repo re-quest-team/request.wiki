@@ -40,4 +40,21 @@ The `pages` directory contains all the web pages that the user can access. Pages
 
 To access the API, which is defined in the `api` folder, you access `example.com/api/api-function`.
 
-The app will be split into two major parts: the studio part and the game part.
+The app will be split into two major parts: the studio part and the game part.  
+  
+# Authors
+
+System architect:
+- Felix Erdmann
+
+Reviewer:
+- Abtin Darbandy
+- Adrian Prawda
+- Denis Stocker
+- Felix Lindenthal
+- Konstantin Geiger
+- Korbinian Wieser
+- Michael Laule
+- Maximilian Waidelich
+- Nikola Pavlovic
+- Thomas Rottenfußer
