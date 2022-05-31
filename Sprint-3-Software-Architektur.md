@@ -36,6 +36,6 @@
 
 [Issue #45](https://github.com/re-quest-team/request/issues/45)
 
-## Person #10
+## Konsti X
 
 Krank
