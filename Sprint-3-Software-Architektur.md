@@ -36,6 +36,6 @@
 
 [Issue #45](https://github.com/re-quest-team/request/issues/45)
 
-## Konsti X
+## Konstantin Geiger
 
 Krank
