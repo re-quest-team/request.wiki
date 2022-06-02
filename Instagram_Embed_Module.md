@@ -1,4 +1,4 @@
-# Instagram
+# Instagram Embed Module
 
 collections/Media/Instagram/EditView.tsx
 ```Typescript
