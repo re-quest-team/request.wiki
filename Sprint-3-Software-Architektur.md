@@ -31,6 +31,7 @@
 ## Thomas Rottenfusser
 
 [Issue #44](https://github.com/re-quest-team/request/issues/44)
+[Instagram Embed Module](https://github.com/re-quest-team/request/wiki/Instagram_Embed_Module)
 
 ## Denis Stocker
 
