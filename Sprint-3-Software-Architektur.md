@@ -25,38 +25,91 @@ Am Anfang habe ich versucht [`react-i18next`](https://react.i18next.com/) zu ver
 
 Da die App schon weit entwickelt ist, war es viel Arbeit durch jede Datei zu gehen und zu schauen ob es denn da Texte gibt wo i18n eingebaut werden muss.
 
+---
+
 ## Niko Pavlovic
 
 [Issue #30](https://github.com/re-quest-team/request/issues/30)
+
+### Umsetzung:  
+- npm Modul [qr-code-styling](https://www.npmjs.com/package/qr-code-styling) (README ladet nur auf [Github](https://github.com/kozakdenys/qr-code-styling))
+  - Probleme:
+    - Modul wirft beim neu laden (F5) `ReferenceError: self is not defined` 
+      - Grund: Es ist ein Client-Side Modul und die Server-Side hat 'window' und 'self' nicht
+      - Fix: npm Modul [node-self](https://www.npmjs.com/package/node-self) (muss vor 'qr-code-styling' importiert werden)
+- PDF erstellen mit [jspdf](https://www.npmjs.com/package/jspdf)
+  - pdf wird mit jpng Screenshot des gerenderten HTML gefüllt und gespeichert
+  - Screenshots werden mit dem npm Modul [html2canvas](https://www.npmjs.com/package/html2canvas) erstellt
+- Styling mit [tailwind](https://tailwindcss.com/docs/installation)
+- Dokumentation von [React](https://reactjs.org/docs/getting-started.html)
+
+### Was gut lief  
+Das alles mit einzelnen UI Komponenten zusammengesetzt wird macht es einfach zu verstehen wo zu arbeiten ist. 
+
+Die downloads für `.png` und `.svg` waren schnell implementiert, da das verwendete Modul bereits eine `.download()` Methode mitgeliefert hat.
+
+Änderungen am Styling waren durch Tailwind einfach umzusetzen und die Dokumentation dazu hat es leicht gemacht bestimmte dinge zu finden. Viel angenehmer als das arbeiten mit `.css` Datein.
+
+Für viele kleinere Probleme auf die man stoßt kann recht schnell eine Antwort oder ein Modul gefunden werden.
+
+Fast Refresh hat es sehr angenehm gemacht die UI zu bearbeiten und schnell etwas zu probieren.
+
+### Was nicht gut gelaufen ist  
+Es gibt sehr viele Module, manche haben mehr Features als gebraucht werden, andere wurden seit Jahre nicht aktualisiert.
+Um die Module zu finden die ich verwende, hab ich nach Popularität und dem Datum des letztes update geschaut.
+
+`ReferenceError: self is not defined`:  
+Sehr viele suchen auf Google, viele mögliche Lösungen ausprobiert, haben alle nicht funktioniert.  
+Dadurch hab ich erst andere Module zum generieren eines stilisierten QR-Codes probiert. 
+Durch Zufall bin ich auf das Modul 'node-self' gestoßen das mein Problem behoben hat, somit konnte ich das erste Modul wieder verwenden.  
+
+QR-Code als `.pdf`  
+Die meisten probierten Module haben nicht ganz wie gewollt funktioniert oder hatten Kleinigkeiten die sie nicht für das Projekt geeignet gemacht haben. 
+
+---
 
 ## lixl99
 
 [Issue #34](https://github.com/re-quest-team/request/issues/34)
 
+---
+
 ## Korbinian Wiesner
 
 [Issue #35](https://github.com/re-quest-team/request/issues/35)
+
+---
 
 ## Abtin Darbandy
 
 [Issue #36](https://github.com/re-quest-team/request/issues/36)
 
+---
+
 ## Michi Paranoia
 
 [Issue #41](https://github.com/re-quest-team/request/issues/41)
 
+---
+
 ## Adrian Prawda
 
 [Issue #42](https://github.com/re-quest-team/request/issues/42)
+
+---
 
 ## Thomas Rottenfusser
 
 [Issue #44](https://github.com/re-quest-team/request/issues/44)
 [Instagram Embed Module](https://github.com/re-quest-team/request/wiki/Instagram_Embed_Module)
 
+---
+
 ## Denis Stocker
 
 [Issue #45](https://github.com/re-quest-team/request/issues/45)
+
+---
 
 ## Konstantin Geiger
 
