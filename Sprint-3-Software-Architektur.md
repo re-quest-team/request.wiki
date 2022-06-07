@@ -128,8 +128,21 @@ Das Aufhalten des Schließens des Eingabefensters beim Drücken des Save Buttons
 ### Umsetzung
 
 - Quest Type der Datenbank hinzufügen
+  - Fragestellung als String
+  - Richtige Antwort als String
+  - Flasche Antworten als String Array
 - Multiple Choice Quest mihilfe von vorheriger Quest"Text_Input" als vorlage starten.
-  - In PlayView 
+  - In PlayView falsche und richtige Antworten mischen und HTML Abschnitt generieren
+- Variable falscheAntwortlänge hinzugefügt 
+
+### Was gut lief
+Viele der notwendigen Ressourcen waren schon Implemntiert, so war ein hinzufügen eines Icons aus der heroicon library schnell umgesetzt.  
+Das GitHub war gut strukturiert und ein eigener Branch war einfach erstellt.
+Es steht einiges and Dokumentation zu React und TypeScript zur Verfügung.
+
+### Was nicht gut lief
+Es war kein Testing möglich, da der Zugriff auf den Authenticator nicht mehr funktionierte. 
+Eine der in JSX benutzten React-funktionen hat in TSX eine anderen Datentyp.
 
 
 ---
