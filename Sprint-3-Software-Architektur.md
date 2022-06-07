@@ -125,6 +125,13 @@ Das Aufhalten des Schließens des Eingabefensters beim Drücken des Save Buttons
 
 [Issue #36](https://github.com/re-quest-team/request/issues/36)
 
+### Umsetzung
+
+- Quest Type der Datenbank hinzufügen
+- Multiple Choice Quest mihilfe von vorheriger Quest"Text_Input" als vorlage starten.
+  - In PlayView 
+
+
 ---
 
 ## Michi Paranoia
