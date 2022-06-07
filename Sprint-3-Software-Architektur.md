@@ -88,12 +88,13 @@ Sourcefile Benennung der files in `collections/Quests/NumberInput` an schon vorh
 
 Type QUEST_NUMBER_INPUT wurde mithilfe von prisma dem Datenbankschema hinzugefügt.  
 
+Als Icon für Number Input Quest hab ich das ' CalculatorIcon'  verwendet.
+
 #### Aufbau von Number Input Quest
 - Frage `string`
 - Antwort `number`
 - Einheit `string`
-- als Icon wurde ein Taschenrechner verwendet
-- Zugriff auf Variablen in Edit-/PlayView über useQuestStore
+- Zugriff auf Variablen in Edit-/PlayView über `useQuestStore`
 
 #### Anzeigen der Einheit
 - mithife der [bootstrap input-group](https://getbootstrap.com/docs/4.0/components/input-group/) Komponente realisiert
@@ -104,9 +105,11 @@ Type QUEST_NUMBER_INPUT wurde mithilfe von prisma dem Datenbankschema hinzugefü
 - mithilfe von [yup](https://www.npmjs.com/package/yup?activeTab=readme) realisiert 
 - file `validation.ts` beinhaltet yup Schema
 - mithilfe von [`useForm(yupResolver)`](https://www.react-hook-form.com/api/useform/) konnte man die einzugebenden Variablen zur Validierung registrieren und die Error in InputField setzen
+
 ### was gut gelaufen ist
 
-Ein
+Anzeigen der Einheit mithilfe von [bootstrap input-group](https://getbootstrap.com/docs/4.0/components/input-group/) war schnell in InputField eingebaut.  
+Das Validierungsschema war mithilfe von [yup](https://www.npmjs.com/package/yup?activeTab=readme) sehr schnell erledigt und desses Aufbau leicht zu verstehen.
 
 ### Probleme bei der Implementierung
 
