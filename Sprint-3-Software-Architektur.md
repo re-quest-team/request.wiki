@@ -25,6 +25,10 @@ Am Anfang habe ich versucht [`react-i18next`](https://react.i18next.com/) zu ver
 
 Da die App schon weit entwickelt ist, war es viel Arbeit durch jede Datei zu gehen und zu schauen ob es denn da Texte gibt wo i18n eingebaut werden muss.
 
+### Probleme
+
+Die Änderungen die von den anderen Studenten gemacht werden, benutzen nicht i18n, man muss also im nächsten Sprint ein letztes mal durch die neuen Dateien gehen und i18n einfügen.
+
 ---
 
 ## Niko Pavlovic
