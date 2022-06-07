@@ -78,9 +78,43 @@ Die meisten probierten Module haben nicht ganz wie gewollt funktioniert oder hat
 
 ---
 
-## Korbinian Wiesner
+## Korbinian Wieser
 
 [Issue #35](https://github.com/re-quest-team/request/issues/35)
+
+### Umsetzung
+
+Sourcefile Benennung der files in `collections/Quests/NumberInput` an schon vorher implementierte Quests angepasst.  
+
+Type QUEST_NUMBER_INPUT wurde mithilfe von prisma dem Datenbankschema hinzugefügt.  
+
+#### Aufbau von Number Input Quest
+- Frage `string`
+- Antwort `number`
+- Einheit `string`
+- als Icon wurde ein Taschenrechner verwendet
+- Zugriff auf Variablen in Edit-/PlayView über useQuestStore
+
+#### Anzeigen der Einheit
+- mithife der [bootstrap input-group](https://getbootstrap.com/docs/4.0/components/input-group/) Komponente realisiert
+- InputField erhielt einen neuen parameter unit, worin man die Einheit dem InputField übergibt
+- Einheit wird unter der Nummerneingabe angezeigt
+
+#### Validierung von Edit und Play Eingabe
+- mithilfe von [yup](https://www.npmjs.com/package/yup?activeTab=readme) realisiert 
+- file `validation.ts` beinhaltet yup Schema
+- mithilfe von [`useForm(yupResolver)`](https://www.react-hook-form.com/api/useform/) konnte man die einzugebenden Variablen zur Validierung registrieren und die Error in InputField setzen
+### was gut gelaufen ist
+
+Ein
+
+### Probleme bei der Implementierung
+
+Validierung in der EditView gestaltete sich recht schwierig, da der Speichern Button außerhalb der Klasse eingebaut wird. Zudem werden die internen Daten, die zur Validierung verwendet werden, nur bei Click außerhalb des InputFields aktualisiert (auch in PlayView).  
+
+Bei SelectField, das als Dropdown Select fungiert, wird der Defaultwert beim Öffnen zur Bearbeitung eines Quests gesetzt.  
+
+Das Aufhalten des Schließens des Eingabefensters beim Drücken des Save Buttons mit ungültiger Validierung musste sehr umständlich in QuestTypeModal implementiert werden (questType -> Validation)
 
 ---
 
@@ -105,21 +139,6 @@ Die meisten probierten Module haben nicht ganz wie gewollt funktioniert oder hat
 ## Thomas Rottenfusser
 
 [Issue #44](https://github.com/re-quest-team/request/issues/44)
-### Umsetzung
-Meta bietet Bibliotheken an, welche es ermöglichen über einen Token auf Instagram Inhalte zuzugreifen. Das war für unsere Zwecke leider nicht geeignet, da wir keinen extra Account bei Meta erstellen wollten bzw. nicht die Nutzer der Anwendung dazu zwingen wollten sich bei Instagram anzumelden. Dabei blieb dann nur noch die Möglichkeit den von Instagram zur Verfügung gestellten Embed Code so umzuschreiben, dass der Code dynamisch veränderbar ist. 
-
-Es gibt zwei Möglichkeiten:
-* iframe
-* Instagram Embed Script
-
-Die zweite Möglichkeit ist rausgeflogen, da das Skript nur einmal ausgeführt wird und somit beim Mehrfachen öffnen des Instagram Embeds Modals, das Embed nicht mehr anzeigt. Somit viel die Entscheidung auf iframe.
-
-### Was gut gelaufen ist
-Mit iframe war die Implementierung einfach, da lediglich der Instagram Embed Link benötigt wird.
-
-### Probleme
-Meta hat in den letzten Jahren viel bei den Instagram Embeds verändert und somit war die Doku, die man im Internet gefunden hat, nicht immer aktuell. Der Embed Code der von Instagram zur Verfügung gestellt wird funktionierte nicht Einwandfrei, es fehlte "http:" beim Skript Source Link. Das Modal führte das Instagram Skript nur einmal aus und beim Erneuten öffnen wurde somit das Instagram Embed nicht mehr angezeigt.
-
 [Instagram Embed Module](https://github.com/re-quest-team/request/wiki/Instagram_Embed_Module)
 
 ---
