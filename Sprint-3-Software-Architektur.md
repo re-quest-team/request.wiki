@@ -138,7 +138,7 @@ Das Aufhalten des Schließens des Eingabefensters beim Drücken des Save Buttons
 ### Was gut lief
 Viele der notwendigen Ressourcen waren schon Implemntiert, so war ein hinzufügen eines Icons aus der heroicon library schnell umgesetzt.  
 Das GitHub war gut strukturiert und ein eigener Branch war einfach erstellt.
-Es steht einiges and Dokumentation zu React und TypeScript zur Verfügung.
+Es steht einiges and Dokumentation zu React und TypeScript zur Verfügung, was die Problembehandlung sehr vereinfachte.
 
 ### Was nicht gut lief
 Es war kein Testing möglich, da der Zugriff auf den Authenticator nicht mehr funktionierte. 
