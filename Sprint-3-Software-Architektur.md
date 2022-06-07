@@ -105,6 +105,21 @@ Die meisten probierten Module haben nicht ganz wie gewollt funktioniert oder hat
 ## Thomas Rottenfusser
 
 [Issue #44](https://github.com/re-quest-team/request/issues/44)
+### Umsetzung
+Meta bietet Bibliotheken an, welche es ermöglichen über einen Token auf Instagram Inhalte zuzugreifen. Das war für unsere Zwecke leider nicht geeignet, da wir keinen extra Account bei Meta erstellen wollten bzw. nicht die Nutzer der Anwendung dazu zwingen wollten sich bei Instagram anzumelden. Dabei blieb dann nur noch die Möglichkeit den von Instagram zur Verfügung gestellten Embed Code so umzuschreiben, dass der Code dynamisch veränderbar ist. 
+
+Es gibt zwei Möglichkeiten:
+* iframe
+* Instagram Embed Script
+
+Die zweite Möglichkeit ist rausgeflogen, da das Skript nur einmal ausgeführt wird und somit beim Mehrfachen öffnen des Instagram Embeds Modals, das Embed nicht mehr anzeigt. Somit viel die Entscheidung auf iframe.
+
+### Was gut gelaufen ist
+Mit iframe war die Implementierung einfach, da lediglich der Instagram Embed Link benötigt wird.
+
+### Probleme
+Meta hat in den letzten Jahren viel bei den Instagram Embeds verändert und somit war die Doku, die man im Internet gefunden hat, nicht immer aktuell. Der Embed Code der von Instagram zur Verfügung gestellt wird funktionierte nicht Einwandfrei, es fehlte "http:" beim Skript Source Link. Das Modal führte das Instagram Skript nur einmal aus und beim Erneuten öffnen wurde somit das Instagram Embed nicht mehr angezeigt.
+
 [Instagram Embed Module](https://github.com/re-quest-team/request/wiki/Instagram_Embed_Module)
 
 ---
