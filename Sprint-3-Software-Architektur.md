@@ -142,7 +142,8 @@ Es steht einiges and Dokumentation zu React und TypeScript zur Verfügung.
 
 ### Was nicht gut lief
 Es war kein Testing möglich, da der Zugriff auf den Authenticator nicht mehr funktionierte. 
-Eine der in JSX benutzten React-funktionen hat in TSX eine anderen Datentyp.
+
+Die variable Erstellung der Seite um verschiedene Antwortmengen darzustellen war nicht eindeutig ersichtlich, da der von mir gewohnte Weg diese zu erstellen nicht funktionierte. Der Datentyp der React-funktion React.createElement(), nicht mit useRef kompatibel war.
 
 
 ---
