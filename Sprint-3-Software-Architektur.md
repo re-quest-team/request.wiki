@@ -150,9 +150,27 @@ Das Array welches die falschen Anwtorten erhielt mussten in eine Map mit Keys ve
 
 ---
 
-## Michi Paranoia
+## Michael Laule
 
 [Issue #41](https://github.com/re-quest-team/request/issues/41)
+
+### Umsetzung
+_Disclaimer: Das Feature konnte nicht rechtzeitig zum Ende des Sprints implementiert werden_
+* Quest Type der Datenbank hinzufügen.
+* Aufbau der Image Combination Quest:
+   * Aufgabenstellung als String 
+   * URL des Bildes das zusammengestellt werden soll als String 
+   * URLs des richtigen Bilder als String Array
+   * URLs des richtigen Bilder als String Array
+   * URLs der vom Spieler ausgewählten Bilder als String Array
+* EditView.tsx, index.ts, PlayView.tsx und store.tsx an die anforderungen der Quest anpassen.
+### Was gut lief
+* Das Projekt ist gut Strukturiert, so das man sich trotz der Größe gut auskennt.
+* Viel Dokumentation zu React und TypeScript.
+### Was nicht gut lief
+* Sehr komplexes Framework, man muss sich in ziemlich viel einarbeiten.
+* Ich hab Probleme mit dem Anzeigen von Bildern.
+* Für das Hochladen von Bildern muss wahrscheinlich noch ein neuer FileUpload als Komponente implementiert werden. 
 
 ---
 
