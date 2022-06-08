@@ -133,7 +133,7 @@ Das Aufhalten des Schließens des Eingabefensters beim Drücken des Save Buttons
   - Flasche Antworten als String Array
 - Multiple Choice Quest mihilfe von vorheriger Quest"Text_Input" als vorlage starten.
   - In PlayView falsche und richtige Antworten mischen und HTML Abschnitt generieren
-- Variable falscheAntwortlänge hinzugefügt 
+- Variable falsche Antwortlänge hinzugefügen und Kontrolle über Knöpfe hinzufügen
 
 ### Was gut lief
 Viele der notwendigen Ressourcen waren schon Implemntiert, so war ein hinzufügen eines Icons aus der heroicon library schnell umgesetzt.  
@@ -144,6 +144,8 @@ Es steht einiges and Dokumentation zu React und TypeScript zur Verfügung, was d
 Es war kein Testing möglich, da der Zugriff auf den Authenticator nicht mehr funktionierte. 
 
 Die variable Erstellung der Seite um verschiedene Antwortmengen darzustellen war nicht eindeutig ersichtlich, da der von mir gewohnte Weg diese zu erstellen nicht funktionierte. Der Datentyp der React-funktion React.createElement(), nicht mit useRef kompatibel war.
+
+Das Array welches die falschen Anwtorten erhielt mussten in eine Map mit Keys verwandelt werden. Die Generation der richtigen Keys umzusetzen war schwierig.
 
 
 ---
