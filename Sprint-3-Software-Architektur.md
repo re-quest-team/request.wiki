@@ -160,6 +160,37 @@ Das Array welches die falschen Anwtorten erhielt mussten in eine Map mit Keys ve
 
 [Issue #42](https://github.com/re-quest-team/request/issues/42)
 
+### Umsetzung
+_Disclaimer: Das Feature konnte nicht rechtzeitig zum Ende des Sprints implementiert werden, mehr dazu hier_
+
+Der Editor sollte als wiederverwendbare, konfigurierbare Komponente Entwickelt werden. Zur implementierung standen dabei zwei Frameworks zur näheren Auswahl, `[Slate.js](https://github.com/ianstormtaylor/slate)` und `[Lexical](https://github.com/facebook/lexical)`. Die entscheidung für Slate.js fiel dabei aus folgenden Gründen:
+* Größere Community macht es signifikant einfacher Lösungen zu etwaig auftretenden Problemen zu finden
+* Stabilers Projekt sicherd das Feature gegen unerwartete Probleme ab (Lexial ist noch in der Beta)
+* Weniger Anderungen zwischen Updates als bei Lexical machen es einfacher relevante Informationen zu dem Projekt zu finden
+
+Die Implementierung des Editors kann in folgende Sektionen unterteilt werden:
+
+#### Toolbar und Buttons
+Die Toolbar und Buttons müssen jeweils auch als wiederverwendbare Komponenten realisiert werden, da Slate.ja keine standard Toolbar anbietet. Die Toolbar stellt dabei das Interface zwischen dem User und der Formatierung der Texteingabe dar. Es existieren zwar bereits Buttons als Komponenten im Projekt, jedoch sind diese nicht flexibel genug konfigurierbar um den Anforderungen der Toolbar gerecht zu werden.
+
+#### Editor
+Der Editor muss als eigenständige Komponente implementiert werden, die die vorher erwähnte Toolbar nutzt um so auf Formatierungsanfragen zu reagieren. Auch muss der Editor im Stande sein Daten im Markdown format zu lesen und zu speichern, was einen seperaten Markdown (de-)serialisierer Erfordert. Die Usereingaben werden zwar während einer laufenden User Session zwischengespeichert, für eine langfristigere Speicherung dieser Daten (z.B. in einer Datenbank) ist jedoch der Nutzer der Komponente erforderlich. Dazu werden callbacks genutzt die den Nutzer über Änderungen in der Nutzereingabe aufmerksam machen
+
+#### (De-)Serialisierer
+Da der Editor Text im Markdown format erkennen und korrekt interpretieren können muss, dies funktionalität aber nicht standardmäßig von Slate.js bereitgestellt wird ist es erfoderlich einen eigenständigen (De-)Serialisierer für die Interne Repräsentation der Nutzereingabe zu entwickeln. Da intern eine HTML repräsentation verwendet wird handelt es sich hierbei konkret um einen HTML-zu-Markdown (De-)Serialisierer.
+
+### Was gut gelaufen ist
+
+Next.js macht es sehr einfach wiederverwendbare Komponenten zu entwickeln und konfigurieren, daher war das Einbinden von selbigen in die bestehende Architektur trivial.
+
+### Was nicht gut gelaufen ist
+
+Ich bin fälschlicherweise davon ausgegangen das es bereits mehr-oder-weniger fertige Lösungen für das gestellte Problem gibt, da Rich-Text Editoren einzubinden einen doch recht häufigen Use-case darstellen. Es hat sich aber gezeigt das es sich bei allen Lösungen in Wahrheit um Frameworks handelt bei denen ein signifikanter Aufwand zur Implementierung betrieben werden muss. Das Demo-Beispiel von [Slate.js](https://www.slatejs.org/examples/richtext) kommt so zum Beispiel auf ca [500](https://github.com/ianstormtaylor/slate/blob/main/site/examples/richtext.tsx) [Zeilen](https://github.com/ianstormtaylor/slate/blob/main/site/components.tsx). Da ich nicht von einem Implementierungsaufwand dieser Größe gerechnet habe ist es mir leider auch nicht gelungen das Feature bis zum Ende des Sprints in ausreichendem Umfang zu Entwickeln.
+
+### Improvements
+
+Der Editor wurde vor der Implementierung des i18n Supports entwickelt und könnte daher um diesen erweitert werden
+
 ---
 
 ## Thomas Rottenfusser
