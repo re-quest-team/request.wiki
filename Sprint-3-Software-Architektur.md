@@ -153,6 +153,7 @@ Das Array welches die falschen Anwtorten erhielt mussten in eine Map mit Keys ve
 ## Michael Laule
 
 [Issue #41](https://github.com/re-quest-team/request/issues/41)
+* [Branch für das Issue](https://github.com/re-quest-team/request/tree/develop-image-comb-quest)
 
 ### Umsetzung
 _Disclaimer: Das Feature konnte nicht rechtzeitig zum Ende des Sprints implementiert werden_
@@ -163,7 +164,7 @@ _Disclaimer: Das Feature konnte nicht rechtzeitig zum Ende des Sprints implement
    * URLs des richtigen Bilder als String Array
    * URLs des richtigen Bilder als String Array
    * URLs der vom Spieler ausgewählten Bilder als String Array
-* EditView.tsx, index.ts, PlayView.tsx und store.tsx an die anforderungen der Quest anpassen.
+* EditView.tsx, index.ts, PlayView.tsx und store.tsx an die Anforderungen der Quest anpassen.
 ### Was gut lief
 * Das Projekt ist gut Strukturiert, so das man sich trotz der Größe gut auskennt.
 * Viel Dokumentation zu React und TypeScript.
