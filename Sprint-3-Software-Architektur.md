@@ -163,7 +163,7 @@ Das Array welches die falschen Anwtorten erhielt mussten in eine Map mit Keys ve
 ### Umsetzung
 _Disclaimer: Das Feature konnte nicht rechtzeitig zum Ende des Sprints implementiert werden, mehr dazu [hier](https://github.com/re-quest-team/request/wiki/Sprint-3-Software-Architektur#was-nicht-gut-gelaufen-ist-2)_
 
-Der Editor sollte als wiederverwendbare, konfigurierbare Komponente Entwickelt werden. Zur implementierung standen dabei zwei Frameworks zur näheren Auswahl, `[Slate.js](https://github.com/ianstormtaylor/slate)` und `[Lexical](https://github.com/facebook/lexical)`. Die entscheidung für Slate.js fiel dabei aus folgenden Gründen:
+Der Editor sollte als wiederverwendbare, konfigurierbare Komponente Entwickelt werden. Zur implementierung standen dabei zwei Frameworks zur näheren Auswahl, [`Slate.js`](https://github.com/ianstormtaylor/slate) und [`Lexical`](https://github.com/facebook/lexical). Die entscheidung für Slate.js fiel dabei aus folgenden Gründen:
 * Größere Community macht es signifikant einfacher Lösungen zu etwaig auftretenden Problemen zu finden
 * Stabilers Projekt sicherd das Feature gegen unerwartete Probleme ab (Lexial ist noch in der Beta)
 * Weniger Anderungen zwischen Updates als bei Lexical machen es einfacher relevante Informationen zu dem Projekt zu finden
