@@ -186,6 +186,26 @@ Meta hat in den letzten Jahren viel bei den Instagram Embeds verändert und somi
 
 [Issue #45](https://github.com/re-quest-team/request/issues/45)
 
+### Umsetzung:  
+-Textarea zum eingeben des Embedcodes zum gewünschten Youtubevideo erstellen.  
+    -Problem  
+      -Es wird nur der Link zum Youtube-Video benötigt.  
+      -Lösung: Link aus dem iframe-string extrahieren und gewünschte features manuell hinzufügen.  
+-Inputfield für Timestamps erstellen.  
+    -Timestamps auslesen und in Sekunden umrechnen.  
+    -Youtube-Link mit Timestamps erweitern.  
+### Was lief gut  
+Mit dem von Felix bereits implementierten Text Module war das aufsetzen des Youtube-Embed-Modules schnell und einfach möglich.  
+
+Der Link zum Youtube-Video war einfach zu extrahieren und die gewünschten features (z.b. Fullscreen und Größe des Videos) waren mit Hilfe von Tailwind schnell implementiert.  
+
+Die fast refresh funktion hat das testen und bugfixen sehr erleichter.  
+
+### Was lief nicht so gut  
+Das extrahieren und speichern der Timestamps aus den erstellten InputFields war aufwändig.  
+
+Kurz vor fertigstellung des Projekts bekam ich beim laden des Gamerooms einen Fehler, welcher auch beim testen ohne dem von mir geschriebenen Code geworfen wurde. Dadurch konnte ich die vollständige Funktionalität der Timestapms nicht auf meinem PC testen und musste das mit Hilfe eines Teammitglieds testen.
+
 ---
 
 ## Konstantin Geiger
