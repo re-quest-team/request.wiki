@@ -18,6 +18,8 @@
 
 ## Korbinian Wieser
 
+[Issue #39](https://github.com/re-quest-team/request/issues/39)
+
 ---
 
 ## Abtin Darbandy
