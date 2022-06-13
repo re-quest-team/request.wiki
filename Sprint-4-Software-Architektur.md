@@ -48,4 +48,4 @@
 
 ## Konstantin Geiger
 
-Krank
+[Issue #40](https://github.com/re-quest-team/request/issues/40)
