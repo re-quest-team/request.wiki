@@ -1,0 +1,51 @@
+# Sprint 3
+
+## Maximilian Waidelich
+
+[Issue #64](https://github.com/re-quest-team/request/issues/64)
+
+---
+
+## Niko Pavlovic
+
+---
+
+## lixl99
+
+[Issue #34](https://github.com/re-quest-team/request/issues/34)
+
+---
+
+## Korbinian Wieser
+
+---
+
+## Abtin Darbandy
+
+---
+
+## Michael Laule
+
+[Issue #41](https://github.com/re-quest-team/request/issues/41)
+
+---
+
+## Adrian Prawda
+
+[Issue #42](https://github.com/re-quest-team/request/issues/42)
+
+---
+
+## Thomas Rottenfusser
+
+[Issue #46](https://github.com/re-quest-team/request/issues/46)
+
+---
+
+## Denis Stocker
+
+---
+
+## Konstantin Geiger
+
+Krank
