@@ -76,6 +76,27 @@ Die meisten probierten Module haben nicht ganz wie gewollt funktioniert oder hat
 
 [Issue #34](https://github.com/re-quest-team/request/issues/34)
 
+### Umsetzung
+
+Erstellung der Text-Input Quest mit vergegebenen Struktur (PlayView, EditView, Index und Store). Die Quest wurde den zu benutzenden Quests hinzugefügt.
+
+#### Aufbau
+- Frage 'String'
+- Antwort 'String'
+- UseQuestStore für Zugriff auf Variablen
+
+Die Frage und die dazugehörende Antwort kann bei der Editview eingelesen und gespeichert werden.
+Bei der Playview wird, bei der Eingabe einer Antwort durch den Spieler diese abgefragt und verglichen (Text eingabe Feld mit "Überprüfen" Button.
+Bei korrekter Eingabe wird successToast und successConfetti aufgerufen. Bei falscher Eingabe incorrectToast.
+
+### Was gut gelaufen ist
+
+Die drüber liegende Struktur der Quests macht es einfach neue Quests zu implementieren.
+
+### Was nicht so gut lief
+
+Probleme mit typescript und reinarbeiten in das Projekt. Noch fehlende Implementierung mehrerer Sprachen alternativ zu deutsch. Wird aber noch hinzugefügt.
+
 ---
 
 ## Korbinian Wieser
