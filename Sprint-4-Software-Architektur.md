@@ -46,6 +46,8 @@
 
 ## Denis Stocker
 
+[Issue #47](https://github.com/re-quest-team/request/issues/47)
+
 ---
 
 ## Konstantin Geiger
