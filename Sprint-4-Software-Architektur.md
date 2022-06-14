@@ -26,6 +26,8 @@
 
 ## Abtin Darbandy
 
+[Issue #65](https://github.com/re-quest-team/request/issues/65)
+
 ---
 
 ## Michael Laule
