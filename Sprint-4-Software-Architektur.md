@@ -8,7 +8,7 @@
 
 ## Niko Pavlovic
 
-[Issue #32](https://github.com/re-quest-team/request/issues/32)
+[Issue #67](https://github.com/re-quest-team/request/issues/67)
 
 ---
 
