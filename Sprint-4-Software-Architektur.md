@@ -70,10 +70,13 @@ Das Vergleichen von Arrays muss implementiert werden. Dabei muss sichergegangen 
 ## Thomas Rottenfusser
 
 [Issue #46](https://github.com/re-quest-team/request/issues/46)
-
 # Umsetzung
+* Code aus Instagram Embed kopieren und anpassen
+* Edit View anpassen um das iframe während der Bearbeitung zu sehen
+* Im Edit View einen Parameter für die Höhe des iframes hinzufügen
+
 Dadurch, dass das iframe bereits im Instagram Embed verwendet worden ist, konnte ich diesen Teil kopieren und an die neue Umgebung anpassen. 
-Da es unterschiede bei der iframe Darstellung bei verschiedenen URLs gibt, habe ich diese so verändert
+Da es unterschiede bei der iframe Darstellung bei verschiedenen URLs gibt, ermögliche ich es, über einen einzustellenden Parameter, die Höhe anzupassen. 
 
 [Code iframe](https://github.com/re-quest-team/request/tree/develop-iframe/collections/Media/IFrame)
 
