@@ -28,6 +28,26 @@
 
 [Issue #65](https://github.com/re-quest-team/request/issues/65)
 
+
+###Umsetzung
+- Ehemalige Multiple Choice Quest umbennen
+- Multiple Choice Quest mit Single Choice Quest als Vorlage erstellen
+- richtige antworten als Arrays und als Maps mit Keys speichern
+- Checkboxes implementieren
+  - Auswahl und Abwahl von Antworten implementieren
+- Antwort Validierung erstellen
+  - Sichergehen das beide Arrays gleich sortiert werden
+  - Vergleich zweier Arrays implementieren 
+
+###Was gut lief
+Große Teile vom Code konnten von der vorherigen Single Choice Quest übernommen werden.
+
+Die Suche nach Lösung ist stark verinfacht, durch die TypeScript Erfahrung des letzen Sprintes
+
+###Was nicht gut lief
+Zum mappen von Arrays müssen Arrays Keys zugeordnet werden. Da beim Mischen der falschen und richtigen Antworten zwei unterschiedliche Arrays mit verschiedenen Keys gemischt werden müssen, müssen entweder neue Keys zugeordnet werden, oder es muss sichergegangen werden, dass die Keys der Antworten sich nicht überschneiden.
+
+Das Vergleichen von Arrays muss implementiert werden. Dabei muss sichergegangen werden das die Reihenfolge beider Arrays übereinstimmt.
 ---
 
 ## Michael Laule
