@@ -70,13 +70,20 @@ Das Vergleichen von Arrays muss implementiert werden. Dabei muss sichergegangen 
 ## Thomas Rottenfusser
 
 [Issue #46](https://github.com/re-quest-team/request/issues/46)
-# Umsetzung
+### Umsetzung
 * Code aus Instagram Embed kopieren und anpassen
 * Edit View anpassen um das iframe während der Bearbeitung zu sehen
 * Im Edit View einen Parameter für die Höhe des iframes hinzufügen
 
 Dadurch, dass das iframe bereits im Instagram Embed verwendet worden ist, konnte ich diesen Teil kopieren und an die neue Umgebung anpassen. 
 Da es unterschiede bei der iframe Darstellung bei verschiedenen URLs gibt, ermögliche ich es, über einen einzustellenden Parameter, die Höhe anzupassen. 
+
+
+### Was gut lief
+Es konnten viele Elemente aus dem iframe Embed übernommen werden. 
+
+### Was nicht gut lief
+Das iframe wurde während der Bearbeitung, nach Veränderung der Parameter, nicht mehr dargestellt. Typescript Code anstelle von HTML im Return löste das Problem.  
 
 [Code iframe](https://github.com/re-quest-team/request/tree/develop-iframe/collections/Media/IFrame)
 
