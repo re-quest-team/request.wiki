@@ -9,6 +9,27 @@
 ## Niko Pavlovic
 
 [Issue #67](https://github.com/re-quest-team/request/issues/67)
+### Umsetzung:  
+- Lücken und deren Karten wollte ich als Drag and Drop (DnD) implementieren
+- dazu wird [react-beautiful-dnd](https://www.npmjs.com/package/react-beautiful-dnd) ([Github](https://github.com/atlassian/react-beautiful-dnd)) verwendet, da es bereits im Projekt verwendet wird ([hier](https://github.com/re-quest-team/request/blob/main/features/room/components/RoomList.tsx))
+  - [Dokumentation](https://github.com/atlassian/react-beautiful-dnd/tree/master/docs)
+  - [Beispiele](https://github.com/atlassian/react-beautiful-dnd/blob/master/docs/about/examples.md)
+- Styling mit [tailwind](https://tailwindcss.com/docs/installation)
+
+### Was gut lief  
+Durch die Dokumentation des Moduls war das Grundgerüst der DnD Funktionalität schnell aufgestellt.  
+
+Fast Refresh hat es leicht gemacht die UI ständig zu testen und auf Fehler zu untersuchen.
+
+Es gab keinen Punkt wo ich nicht wusste was zu machen ist, es ist klar wo der GapText Ordner hin muss und welche File Struktur zu benutzen ist.
+Die Aufgaben der einzelnen Files war am Beispiel von [Crypto](https://github.com/re-quest-team/request/tree/main/collections/Quests/Crypto) leicht zu erkennen.
+
+### Was nicht gut gelaufen ist  
+Vergessen das `schema.prisma` auf `origin/develop` zu pushen nachdem die GapText Quest zur Datenbank hinzugefügt wurde.
+- Ist schnell aufgefallen und wurde von jemanden behoben
+
+Durch das nutzen von mehreren Arrays gab es schnell Fehler die erst nach einer Weile auffallen.
+Beispielsweise das aufrufen eines Elements `type { key, value }` aus einem Array `type { key, value }[]` über den index `array[index]` statt nach dem Schlüssel zu filtern `array.filter(elm => elm.key == x)`  
 
 ---
 
