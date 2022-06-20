@@ -39,6 +39,7 @@
 - Antwort Validierung erstellen
   - Sichergehen das beide Arrays gleich sortiert werden
   - Vergleich zweier Arrays implementieren 
+- Der Vergleich zweier String Arrays wurde in einer sepereraten Klasse erstellt, da dieser womöglich mehrfach benutzt werden könnte
 
 ### Was gut lief
 
