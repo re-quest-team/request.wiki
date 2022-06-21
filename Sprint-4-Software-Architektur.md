@@ -36,6 +36,16 @@ Beispielsweise das aufrufen eines Elements `type { key, value }` aus einem Array
 ## lixl99
 
 [Issue #34](https://github.com/re-quest-team/request/issues/34)
+### Umsetzung
+- Die Text Input Quest war fertig zu stellen.
+- Der Sprach support für Deutsch und Englisch sollte hinzugefügt werden.
+- Über das intl konnte dies leicht mit aufgenommen werden.
+
+### Was gut lief
+Die Struktur für mehrere Sprachen ist sehr intuitiv und leicht zu benutzen. Dadurch konnte dies schnell hinzugefügt werden.
+
+### Was nicht so gut lief
+Kommunikation im Projekt war nicht so gut. Was zu tun ist und wer was übernimmt. Und wie beim letzten Sprint, javascript und typescrypt ist für mich noch verwirrend zu benutzen.
 
 ---
 
