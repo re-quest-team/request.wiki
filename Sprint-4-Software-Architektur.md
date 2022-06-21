@@ -60,6 +60,27 @@ Kommunikation im Projekt war nicht so gut. Was zu tun ist und wer was übernimmt
 
 [Issue #39](https://github.com/re-quest-team/request/issues/39)
 
+### Umsetzung
+
+- alle Quests werden `QuestTypeModal` als Parameter übergeben, damit man die Quest nach Abschluss der Quest Option darstellen kann
+- in `QuestTypeModal` wird die Option beim Speichern in der Entität Quest abgespeichert
+- in RoomView werden die Quests nun nach Abschluss einer anderen angezeigt, falls die Option eingestellt wurde
+- Option kann man an- und ausschalten
+- bei Aktivierung wird ein weiteres SelectField angegeben zur Angabe der Quest
+- für i18n wurde `indexOf` hinzugefügt
+
+Vor der Implementierung dieses Issues war ein "hard coded" Beispiel im Projekt eingebaut, worauf man gut aufbauen konnte.
+
+### Was gut lief
+
+Verstecken der Quests, die nach Abschluss anderer angezeigt werden sollen, konnte gut durch Abänderung des vorher verwendeten Mappings implementiert werden. Nach Abschluss einer Quest wird automatisch die Anzeige der Quests aktualisiert, weshalb das Einbauen dieses Baustein weniger komplex als erwartet war. Das "hard coded" Beispiel war eine gute Grundlage zur Implementierung der Anzeige eines Quests nach Abschluss einer anderen Quest.
+
+### Probleme bei der Umsetzung
+
+Die `SelectFields` (bzw. Dropdowns) werden bei erneutem Öffnen der Quest auf den Standard zurückgesetzt. Zudem konnte kein Wert bei Öffnen des Modals dem `SelectField` zugewiesen werden. Liegt womöglich an der Umsetzung der `SelectFields`.  
+
+Beim Einbauen der Option eine Quest nach Abschluss einer anderen anzuzeigen, gab es Probleme bei der Definition der [1:1 Relation zu sich selbst](https://www.prisma.io/docs/concepts/components/prisma-schema/relations/self-relations) (hier: Entität `Quest`). Final mussten zwei Relations und ein Key der Quest zum Schemata hinzugefügt werden. Relational Quest Objekt zu sich selbst (hier: `showAfter`) konnten nicht verwendet werden, alles musste über den Key gehandhabt werden.
+
 ---
 
 ## Abtin Darbandy
