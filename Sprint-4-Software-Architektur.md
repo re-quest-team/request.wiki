@@ -81,8 +81,6 @@ Kommunikation im Projekt war nicht so gut. Was zu tun ist und wer was übernimmt
 
 ### Was gut lief
 
-Große Teile vom Code konnten von der vorherigen Single Choice Quest übernommen werden.
-
 Die Suche nach Lösung ist stark verinfacht, durch die TypeScript Erfahrung des letzen Sprintes
 
 ### Was nicht gut lief
@@ -90,6 +88,8 @@ Die Suche nach Lösung ist stark verinfacht, durch die TypeScript Erfahrung des 
 Zum mappen von Arrays müssen Arrays Keys zugeordnet werden. Da beim Mischen der falschen und richtigen Antworten zwei unterschiedliche Arrays mit verschiedenen Keys gemischt werden müssen, müssen entweder neue Keys zugeordnet werden, oder es muss sichergegangen werden, dass die Keys der Antworten sich nicht überschneiden.
 
 Das Vergleichen von Arrays muss implementiert werden. Dabei muss sichergegangen werden das die Reihenfolge beider Arrays übereinstimmt.
+
+CleanCode wurde für Single Choice nicht beachtet. Ein Großteil des Codes mustte neu geschrieben werden.
 
 ---
 
