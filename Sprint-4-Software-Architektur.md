@@ -4,6 +4,13 @@
 
 [Issue #64](https://github.com/re-quest-team/request/issues/64)
 
+### Umsetzung
+Neue Dateien anschauen und i18n einfügen
+
+### Was gut lief
+Wegen git history und git diff konnten die Änderungen schnell gefunden werden.  
+Bei manchen Dateien wurde schon im letzten Sprint von den anderen Teammitglieder i18n eingebaut wodurch sich die Arbeitslast reduziert hat.
+
 ---
 
 ## Niko Pavlovic
