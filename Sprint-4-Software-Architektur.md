@@ -118,6 +118,30 @@ CleanCode wurde für Single Choice nicht beachtet. Ein Großteil des Codes mustt
 
 [Issue #41](https://github.com/re-quest-team/request/issues/41)
 
+- [Branch für das Issue](https://github.com/re-quest-team/request/tree/develop-image-comb-quest) 
+### Umsetzung
+    - Der  Strukturelle Aufbau der Quest wurde leicht verändert:
+        - Aufgabenstellung als String.
+        - URL des Bildes das zusammengestellt werden soll als String.
+        - URLs der richtigen Bilder als String Array.
+        - URLs der falschen Bilder als String Array.
+        - URLs der zu richtigen und falschen Bilder als String Array in zufälliger Reihenfolge.
+        - Richtige Antworten als Boolean Array.
+    - Richtige Antworten werden in einer Map mit Nummer als Key und Boolean als Value gespeichert.
+
+### Was gut lief
+    - Das Projekt ist gut Strukturiert, so das man sich trotz der Größe gut auskennt. 
+    - Viel Dokumentation zu React und TypeScript. 
+    - Mit den Beispiel Bildern funktioniert die Quest so wie sie gedacht ist.
+### Was nicht gut lief
+    - Sehr komplexes Framework, man muss sich in ziemlich viel einarbeiten. 
+    - Um eine variable Anzahl an Bilder, jeweils mit einer Checkbox, anzuzeigen und zu verwalten hat mich recht viel Zeit gekostet
+    - Nicht so leicht zum debuggen daher ist die Fehlersuche kein Spaß.
+        - Schwierigkeiten mit maps: ich dachte ich verwende Strings als Key es waren aber Objekte
+        - .includes() bei Arrays hat aus dem gleichen Grund nicht funktioniert
+    - Das Feature, das Bilder hochgeladen werden können, konnte leider auch in diesem Sprint nicht realisiert werden.
+        - Daher muss auf die Antwort von Felix Erdmann gewartet werden, ob mein Branch auf den develop Branch gemerged werden kann.
+
 ---
 
 ## Adrian Prawda
