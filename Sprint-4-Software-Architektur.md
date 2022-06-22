@@ -223,6 +223,21 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 
 ## Laufzeitansicht 6
 
+Im folgenden wird beschrieben wie ein User eine bereits erstelle Quest spielen kann. Das Diagramm zeigt eine beispielhafte Interkation von der Startseite bis zum Spielen und Lösen einer speziellen Quest.
+
+![Runtime View - Solve Quest ](https://i.imgur.com/kkNFcGU.jpg)
+
+Zuerst werden auf der Startseite alle verfügbaren Games angezeigt. Dazu wird der /api/games Endpoint ohne Argument angesprochen um eine Liste aller verügbarer Games zu erhalten.
+
+Nach dem selektieren einer dieser Games wird der Nutzer zur ersten Quest des ersten Rooms des Games weitergeleitet. Dazu wird zuerst der `/api/games` Endpoint angesprochen mit der Game ID als Argument um die IDs der darin enthalten Rooms herauszufinden. 
+
+Die erste dieser IDs wird verwendet um über den `/api/room` Endpoint mit der Room ID als Argument die Liste an Quest IDs zu erhalten, die in diesem Room sind.
+
+Final wird über den `/api/quest` Endpoint mit der ersten Quest ID als Argument die Daten der Quest die angezeigt werden soll ermittelt. Diese Quest wird dann schlussendlich dem User angezeigt.
+
+Der User kann nun die Quest frei bearbeiten. Wenn die Bearbeitung der Quest abgeschlossen ist, kann der User der Logik dies über einen Button signalisieren. Dieser wiederum führt die `onSolve()` Methode der Quest aus die die Lösung auf Richtigkeit überprüft und das Ergebnis dieser Lösung lokal auf dem Endgerät des Users speichert. Dem User wird anschließend bekanntgegeben ob er die Quest erfolgreich gelöst hat.
+
+
 ## Architekturentscheidungen 9
 
 |Beschreibung|Kontext|Entscheidungen|Konsequenzen|Status|
