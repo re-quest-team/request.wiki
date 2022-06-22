@@ -153,6 +153,22 @@ Das iframe wurde während der Bearbeitung, nach Veränderung der Parameter, nich
 
 [Issue #47](https://github.com/re-quest-team/request/issues/47)
 
+### Umsetzung:  
+- Image Module basierend auf dem Text Module und dem Youtube Module erstellen.  
+- Die von React bereitgestellte Image component importieren.  
+- Mit Hilfe der Image optimization das eingefügte Bild an die Größe des Containers anpassen.  
+
+
+### Was lief gut  
+Vieles vom Code konnte aus den Text bzw. Youtube Modulen übernommen werden.  
+
+Die Image component, welche in React zur Verfügung steht macht das Einfügen und bearbeiten von Bildgrößen sehr einfach.  
+
+### Was lief nicht so gut  
+Ich habe zunächst viel Zeit investiert um ein Image mit einem iframe einzufügen, bei diesen iframes ist das optimieren der Bilder allerdings sehr umständlich.  
+Die Schärfe der angezeigten Bilder hängt von der originalen Auflösung der Bilder ab und kann manuell nicht geändert werden.  
+
+
 ---
 
 ## Konstantin Geiger
