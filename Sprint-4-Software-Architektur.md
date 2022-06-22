@@ -158,3 +158,19 @@ Das iframe wurde während der Bearbeitung, nach Veränderung der Parameter, nich
 ## Konstantin Geiger
 
 [Issue #40](https://github.com/re-quest-team/request/issues/40)
+
+### Blockly Quest:
+
+### Was gut gelaufen ist
+- Einarbeitung ins Projekt
+- Einfügen der Quest in die Questauswahl
+
+### Was nicht gut gelaufen ist
+- Schlechte Dokumentation der React implementation von Blockly
+- Sehr viele implentationsarten führt zu verwirrung was zu wem gehört
+- Zu wenig Zeit
+
+### Probleme
+Nach unterschiedlichen Methoden die Blockly Quest einzubauen hat sich letzendlich immer das 
+selbe Problem gestellt. Das Grid und die Toolbox werden nicht angezeigt. Vermutung ist das 
+diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest geöffnet wird.
