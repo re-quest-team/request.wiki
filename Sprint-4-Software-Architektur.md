@@ -223,9 +223,11 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 
 ## Laufzeitansicht 6
 
+### Quest spielen
+
 Im folgenden wird beschrieben wie ein User eine bereits erstelle Quest spielen kann. Das Diagramm zeigt eine beispielhafte Interkation von der Startseite bis zum Spielen und Lösen einer speziellen Quest.
 
-![Runtime View - Solve Quest ](https://i.imgur.com/kkNFcGU.jpg)
+![Runtime View - Solve Quest ](https://github.com/re-quest-team/request/blob/dokumentation/Sprint-4/arc42_runtime_view_%20play.jpg)
 
 Zuerst werden auf der Startseite alle verfügbaren Games angezeigt. Dazu wird der /api/games Endpoint ohne Argument angesprochen um eine Liste aller verügbarer Games zu erhalten.
 
@@ -236,6 +238,27 @@ Die erste dieser IDs wird verwendet um über den `/api/room` Endpoint mit der Ro
 Final wird über den `/api/quest` Endpoint mit der ersten Quest ID als Argument die Daten der Quest die angezeigt werden soll ermittelt. Diese Quest wird dann schlussendlich dem User angezeigt.
 
 Der User kann nun die Quest frei bearbeiten. Wenn die Bearbeitung der Quest abgeschlossen ist, kann der User der Logik dies über einen Button signalisieren. Dieser wiederum führt die `onSolve()` Methode der Quest aus die die Lösung auf Richtigkeit überprüft und das Ergebnis dieser Lösung lokal auf dem Endgerät des Users speichert. Dem User wird anschließend bekanntgegeben ob er die Quest erfolgreich gelöst hat.
+
+
+### Game erstellen und Raum mit Quest hinzufügen
+
+Im folgenden wird beschrieben wie ein User ein neues Game mit einem Room und einer darin enthaltener Quest erzeugt wird. Das Diagramm zeigt eine beispielhafte Interkation von der Login Seite bis zum hinzufügen der Quest zu einem Room.
+
+![Runtime View - Create Game](https://github.com/re-quest-team/request/blob/dokumentation/Sprint-4/sa_arc42_runtime_view_create_game.jpg)
+
+Zuerst werden die Credentials des Users and Congnito weitergeleitet. Cognito verifiziert daraufhin den Nutzer und sendet einen session token zurück an die Logik, wenn die Credentials des Users korrekt waren. Nur dann wird der User auf die Studio Seite weitergeleitet.
+
+Der User kann auf der Studio Seite ein neues Game erstellen. Dies wird über einen POST an den `/api/game` Endpoint realisiert, der daraufhin der Logik die ID des soeben erstellten Games übermittelt. Der Aufruf des Enpoints persistiert gleichzeitig auch das neu erstellte Game. Sollte das Game erfolgreich erstellt worden sein wird dies dem Nutzer visuell mitgeteilt.
+
+Der User kann nun über einen Button dem erstellten Game einen neuen Room hinzufügen. Dies wird über einen POST an den `/api/room` Endpoint realisiert. Dieser fügt der Datenbank einen neuen Raum hinzu und assoziiert diesen mit dem übergeordneten Game. Auch hier wird der Logik die ID des neu erstellen Rooms übermittelt.
+
+In dem neu erstellten Raum kann der User über Buttons neue Quests hinzufügen. Auch dies wird über einen POST an den `api/quest` Endpoint realisiert, dem die ID der zu erstellenden Quest als Argument übermittelt wird. Dieser fügt der Datenbank eine neue Kopie einer Quest hinzu und assoziiert sie mit dem übergeordneten Room.
+
+Der User ändert nun die Beschreibung der Quest, welches ein PUT an den `/api/quest` Endpoint zur Folge hat. Dieser erhält die ID der Quest und die geänderte Beschreibung als Argument. Die Logik modifiziert daraufhin den entsprechenden Datenbankeintrag.
+
+Danach änder der User die Beschreibung des Raumes, welches ein PUT an den `/api/room` Endpoint zur Folge hat. Dieser erhält die ID des Rooms und die geänderte Beschreibung als Argument. Die Logik modifiziert daraufhin den entsprechenden Datenbankeintrag.
+
+Schlussendlich ändert der User die Beschreibung des Games selbst, welches wiederum ein PUT an den `/api/game` Endpoint zur Folge hat. Dieser erhält die ID des Games und die geänderte Beschreibung als Argument. Auch hier modifiziert die Logik daraufhin den entsprechenden Datenbankeintrag.
 
 
 ## Architekturentscheidungen 9
