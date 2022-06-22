@@ -227,7 +227,7 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 
 |Beschreibung|Kontext|Entscheidungen|Konsequenzen|Status|
 | -          |-      |-             |-     |-           |
-| Programmiersprache | Die Entwicklung benötigt eine Programmiersprache für die Webentwicklung | Typescript | Die Studenten mussten sich mit einer neuen Programmiersprache befassen | Implementiert |
+| Programmiersprache | Die Entwicklung benötigt eine Programmiersprache für die Webentwicklung | TypeScript | Die Studenten mussten sich mit einer neuen Programmiersprache befassen | Implementiert |
 | Framework     | Ein Framework unterstützt die Entwicklung | Next.js - React | Erleichterte Bedienung von React | Implementiert | 
 | Dateispeicher | Ein Datenspeicher für größere Dateien wird benötigt | S3 bucket | Re:edu ist von AWS abhängig  | Implementiert |
 | Datenbank     |  Persistente Datenhaltung   |  Prisma | Datenhaltung ist vereinfacht worden | Implementiert |
