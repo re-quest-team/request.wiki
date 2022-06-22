@@ -1,6 +1,6 @@
 # Sprint 4
 
-**Arc42 Doku** ist [hier](#Doku%20Arc42)
+**Arc42 Doku** ist [hier](#doku-arc42)
 
 ## Maximilian Waidelich
 
