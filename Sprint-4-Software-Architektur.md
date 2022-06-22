@@ -227,5 +227,8 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 
 |Beschreibung|Kontext|Entscheidungen|Konsequenzen|Status|
 | -          |-      |-             |-     |-           |
-| Instagram Embed | Embed um Instagram Posts im Spiel über Modal anzuzeigen | Abfrage des Instagram Posts wird über ein iframe realisiert, da sonst das Modal den Instagram Post nur beim ersten öffnen anzeigen würde, wenn man das Instagram Skript verwendet | funktionsfähige Implementierung | Implementiert |
-| iframe   | iframe Implementierung, um verschiedene Web Inhalte im Spiel über Modal darzustellen | Anpassbare Höhe verwenden und Darstellung in der Bearbeitungssicht | Nutzer kann die Größe des iframes je nach Inhalt anpassen und den Effekt sofort sehen, somit sind Inhalte mit den gewünschten Abmaßen im Spiel sichtbar | Implementiert |
+| Programmiersprache | Die Entwicklung benötigt eine Programmiersprache für die Webentwicklung | Typescript | Die Studenten mussten sich mit einer neuen Programmiersprache befassen | Implementiert |
+| Framework     | Ein Framework unterstützt die Entwicklung | Next.js - React | Erleichterte Bedienung von React | Implementiert | 
+| Dateispeicher | Ein Datenspeicher für größere Dateien wird benötigt | S3 bucket | Re:edu ist von AWS abhängig  | Implementiert |
+| Datenbank     |  Persistente Datenhaltung   |  Prisma | Datenhaltung ist vereinfacht worden | Implementiert |
+| Verifizierung | Persönliche Daten müssen gesichert werden | Amazon Cognito | Verifizierung ist vereinfacht | Implmentiert |
