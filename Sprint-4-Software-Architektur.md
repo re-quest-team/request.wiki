@@ -231,4 +231,16 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 | Framework     | Ein Framework unterstützt die Entwicklung | Next.js - React | Erleichterte Bedienung von React | Implementiert | 
 | Dateispeicher | Ein Datenspeicher für größere Dateien wird benötigt | S3 bucket | Re:edu ist von AWS abhängig  | Implementiert |
 | Datenbank     |  Persistente Datenhaltung   |  Prisma | Datenhaltung ist vereinfacht worden | Implementiert |
-| Verifizierung | Persönliche Daten müssen gesichert werden | Amazon Cognito | Verifizierung ist vereinfacht | Implmentiert |
+| Verifizierung | Persönliche Daten müssen gesichert werden | Amazon Cognito | Verifizierung ist vereinfacht | Implementiert |
+
+Implementiert
+--
+
+
+<br class="Apple-interchange-newline">
+
+Implementiert
+--
+
+
+<br class="Apple-interchange-newline"> |
