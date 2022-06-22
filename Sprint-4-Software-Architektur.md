@@ -222,3 +222,6 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 ## 6 Laufzeitansicht
 
 ## 9 Architekturentscheidungen
+
+|Beschreibung|Kontext|Entscheidungen|Status|Konsequenzen|
+| -          |-      |-             |-     |-           |
