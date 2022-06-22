@@ -151,6 +151,20 @@ CleanCode wurde für Single Choice nicht beachtet. Ein Großteil des Codes mustt
 
 [Issue #42](https://github.com/re-quest-team/request/issues/42)
 
+### Markdown Editor Component:
+
+### Was gut gelaufen ist
+- Einarbeitung in Slate dank guter und ausführlicher Dokumentation
+- Integration in die Komponentenstruktur von next.js
+
+### Was nicht gut gelaufen ist
+- Stylen der Komponenten z.T. nicht einfach und schwer zu Debuggen
+- Wartbarkeit und Erweiterbarkeit schwierig dank zum Teil stark gekoppelter Komponenten(beziehungen)
+- Wegen einer vorhergehenden Erkrankung war weniger Zeit als ursprünglich eingeplant
+
+### Probleme
+Buttons sind noch nicht horizontal aligned. Auch fehlt noch ein read-only Flag und eine Möglichkeit Markdown direkt in den Editor einzuspeisen oder in Markdown formatierten Text von diesem zu erhalten. Desweiteren gibt es noch diverse bugs wenn Formatierungsoptionen Zeilenweise angewandt werden sollen.
+
 ---
 
 ## Thomas Rottenfusser
