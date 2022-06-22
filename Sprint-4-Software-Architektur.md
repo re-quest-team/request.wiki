@@ -225,5 +225,5 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 
 |Beschreibung|Kontext|Entscheidungen|Konsequenzen|Status|
 | -          |-      |-             |-     |-           |
-| Instagram Embed | Embed um Instagram Posts anzuzeigen | Abfrage des Instagram Posts wird über ein iframe realisiert, da sonst das Modal den Instagram Post nur beim ersten öffnen anzeigen würde, wenn man das Instagram Skript verwendet | funktionsfähige Implementierung | Implementiert |
+| Instagram Embed | Embed um Instagram Posts im Spiel über Modal anzuzeigen | Abfrage des Instagram Posts wird über ein iframe realisiert, da sonst das Modal den Instagram Post nur beim ersten öffnen anzeigen würde, wenn man das Instagram Skript verwendet | funktionsfähige Implementierung | Implementiert |
 | iframe   | iframe Implementierung, um verschiedene Web Inhalte im Spiel über Modal darzustellen | Anpassbare Höhe verwenden und Darstellung in der Bearbeitungssicht | Nutzer kann die Größe des iframes je nach Inhalt anpassen und den Effekt sofort sehen, somit sind Inhalte mit den gewünschten Abmaßen im Spiel sichtbar | Implementiert |
