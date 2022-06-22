@@ -215,3 +215,10 @@ Die Schärfe der angezeigten Bilder hängt von der originalen Auflösung der Bil
 Nach unterschiedlichen Methoden die Blockly Quest einzubauen hat sich letzendlich immer das 
 selbe Problem gestellt. Das Grid und die Toolbox werden nicht angezeigt. Vermutung ist das 
 diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest geöffnet wird.
+
+
+# Arc42
+
+## 6 Laufzeitansicht
+
+## 9 Architekturentscheidungen
