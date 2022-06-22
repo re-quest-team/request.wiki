@@ -233,14 +233,6 @@ diese nicht kompatibel sind mit dem Modal Fenster was beim Spielen einer Quest g
 | Datenbank     |  Persistente Datenhaltung   |  Prisma | Datenhaltung ist vereinfacht worden | Implementiert |
 | Verifizierung | Persönliche Daten müssen gesichert werden | Amazon Cognito | Verifizierung ist vereinfacht | Implementiert |
 
-Implementiert
---
-
-
-<br class="Apple-interchange-newline">
-
-Implementiert
---
 
 
 <br class="Apple-interchange-newline"> |
