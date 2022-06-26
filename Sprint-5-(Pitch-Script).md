@@ -1,8 +1,8 @@
 # 3min Pitch
 
-Wart ihr schonmal im Museum?  
-_Schon ziemlich langweiling_  
-Schonmal ein Escaperoom gemacht?  
+Wart ihr schon mal im Museum?  
+_Schon ziemlich langweilig_  
+Schon mal ein Escaperoom gemacht?  
 _Schon ziemlich wild_
 
 Was wenn wir die beiden kombinieren?
