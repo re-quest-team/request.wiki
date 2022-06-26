@@ -12,31 +12,41 @@ Was wenn wir die beiden kombinieren?
 ![re:quest](https://github.com/re-quest-team/request/blob/main/assets/logos/request-logo.svg)
 
 ## Was ist re:quest
-["re:quest ist ein Open Source Framework zum Erstellen webbasierter "Quests" (im Stile von Escape Games). [...]"](https://request-reedu.vercel.app/en/faq)
-Kinder und Jugendliche sollen spielerisch digitale Kompetenzen erlernen, mithilfe von Aufgaben im Bereich von Informatik, Social Media, Data Science usw.
+
+re:quest ist ein Open Source Framework zum Erstellen webbasierter "Quests" (im Stile von Escape Games), bei deren Lösung Digitale Kompetenzen – aber vor allem der Spaß gefördert wird. Entlang von Storys, werden Aufgaben gelöst, visuell programmiert oder Daten exploriert und analysiert.
+
+## An wen richtet sich re:quest?
+
+Bei der Zielgruppe unterscheiden wir zwischen den Ersteller\*innen und den Spieler\*innen der digitalen Escape Games. Außerschulische Bildungseinrichtungen wie Museen oder Schülerlabore können Quests erstellen und Kindern und Jugendlichen anbieten. Diese können am PC, Laptop, Tablet oder Smartphone interaktiv die Rätsel in den Abenteuern lösen.
+
+## Wie kann re:quest genutzt werden?
+
+re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe von modernen Webtechnologien vollständig im Browser geschehen.
 
 ---
----
 
-# Aufgabe
--die von Ihnen gewählten Architekturen (ggf. mehrere alternative Architekturen)
+Wir haben nicht entschieden was wir benutzen
 
-Wurde nicht von uns gewählt:
 Stack:
+
 - Node JS
   - Next JS : React (based) Framework
     - Javascript / Typescript
   - Prisma : Data modeling language
   - Tailwindcss : styling
- - AWS Suite
+- AWS Suite
   - RDS: Database (postgreSQL)
   - Lambda : "event-driven, serverless computing platform"
   - Cognito : Authorization Tool
   - S3 : File uploader
 - Deployment für die Entwicklung mit Vercel
 
-- eine kurze Reflexion zu:
+Eine kurze Reflexion zu:
   - Was ist für Sie die größte Herausforderung in dem Projekt?
+    - Javascript und Typescript lernen  
+      `== vs ===`  
+      `('b' + 'a' + + 'a' + 'a') = 'baNaNa'`  
+      `++[[]][+[]]+[+[]] = '10'` (Nein das ist nicht [Brainfuck](https://de.wikipedia.org/wiki/Brainfuck))
     - Mit Next JS vertraut machen
     - Alle arbeiten mit der gleichen DB, jeder muss die Änderungen am Schema haben da ohne diese nicht auf die DB zugegriffen werden kann
   - Was haben Sie in dem Projekt gelernt?
