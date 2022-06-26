@@ -7,7 +7,7 @@ Schon mal ein Escaperoom gemacht?
 
 Was wenn wir die beiden kombinieren?
 
-\*\**BAM*\*\*
+\*\**BAM* \*\*
 
 ![re:quest](https://github.com/re-quest-team/request/blob/main/assets/logos/request-logo.svg)
 
