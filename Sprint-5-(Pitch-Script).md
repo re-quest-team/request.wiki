@@ -1,13 +1,13 @@
 # 3min Pitch
 
 Wart ihr schon mal im Museum?  
-_Schon ziemlich langweilig_  
+*Schon ziemlich langweilig*  
 Schon mal ein Escaperoom gemacht?  
-_Schon ziemlich wild_
+*Schon ziemlich wild*
 
 Was wenn wir die beiden kombinieren?
 
-\*\*_**BAM**_ \*\*
+\*\***BAM**\*\*
 
 ![re:quest](https://github.com/re-quest-team/request/blob/main/assets/logos/request-logo.svg)
 
