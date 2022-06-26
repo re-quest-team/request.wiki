@@ -7,7 +7,7 @@ _Schon ziemlich wild_
 
 Was wenn wir die beiden kombinieren?
 
-\*\*_**BAM**_  \*\*
+\*\*_**BAM**_ \*\*
 
 ![re:quest](https://github.com/re-quest-team/request/blob/main/assets/logos/request-logo.svg)
 
