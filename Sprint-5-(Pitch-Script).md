@@ -12,12 +12,8 @@ Was wenn wir die beiden kombinieren?
 ![re:quest](https://github.com/re-quest-team/request/blob/main/assets/logos/request-logo.svg)
 
 ## Was ist re:quest
-"re:quest ist ein Open Source Framework zum Erstellen webbasierter "Quests" (im Stile von Escape Games). [...]"[^1]
-Kinder und Jugendliche sollen spielerisch digitale Kompetenzen erlernen, mithilfe von Aufgaben im Bereich von Informatik, Social Media, Data Science usw. . 
-
-
-
-  [^1]: https://request-reedu.vercel.app/en/faq
+["re:quest ist ein Open Source Framework zum Erstellen webbasierter "Quests" (im Stile von Escape Games). [...]"](https://request-reedu.vercel.app/en/faq)
+Kinder und Jugendliche sollen spielerisch digitale Kompetenzen erlernen, mithilfe von Aufgaben im Bereich von Informatik, Social Media, Data Science usw.
 
 ---
 ---
