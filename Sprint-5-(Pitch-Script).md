@@ -21,7 +21,11 @@ Bei der Zielgruppe unterscheiden wir zwischen den Ersteller\*innen und den Spiel
 
 ## Wie kann re:quest genutzt werden?
 
-re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. (Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe von modernen Webtechnologien vollständig im Browser geschehen.)
+re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe des React-frameworks next.js vollständig im Browser geschehen.
+
+## Was ist React?
+
+
 
 ---
 
