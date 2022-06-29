@@ -29,7 +29,7 @@ Bei React handelt es sich um eine Javascript Library die Developer unterstützt 
 
 ## Was ist Next.js?
 
-Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Websiten und Webserver zu programmieren. Next.js vereinfacht vieles was mit React sehr aufwändig ist: das Routing beispielsweise, wird einem von Next.js vorgegeben und wird einfach durch die Ordner Hierarchie und den Dateinamen gemacht.
+Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Websiten und Webserver zu programmieren. Next.js vereinfacht vieles was mit React sehr aufwändig ist: das Routing beispielsweise, wird einem von Next.js vorgegeben und wird einfach durch die Ordner Hierarchie und den Dateinamen erzeugt.
 
 ---
 
