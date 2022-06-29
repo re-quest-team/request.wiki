@@ -25,7 +25,9 @@ re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und m
 
 ## Was ist React?
 
+## Was ist Next.js?
 
+Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Websiten und Webserver zu programmieren. Next.js vereinfacht vieles was mit React sehr aufwändig ist: zum Beispiel das Routing braucht man nicht selber machen.
 
 ---
 
