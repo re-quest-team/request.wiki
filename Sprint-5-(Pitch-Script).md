@@ -21,7 +21,7 @@ Bei der Zielgruppe unterscheiden wir zwischen den Ersteller\*innen und den Spiel
 
 ## Wie kann re:quest genutzt werden?
 
-re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe des React-frameworks next.js vollständig im Browser geschehen.
+re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe des React-frameworks Next.js vollständig im Browser geschehen.
 
 ## Was ist React?
 
@@ -29,7 +29,7 @@ Bei React handelt es sich um eine Javascript Library die Developer unterstützt 
 
 ## Was ist Next.js?
 
-Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Websiten und Webserver zu programmieren. Next.js vereinfacht vieles was mit React sehr aufwändig ist: zum Beispiel das Routing braucht man nicht selber machen.
+Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Websiten und Webserver zu programmieren. Next.js vereinfacht vieles was mit React sehr aufwändig ist: das Routing beispielsweise, wird einem von Next.js vorgegeben.
 
 ---
 
