@@ -25,7 +25,7 @@ re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und m
 
 ## Was ist React?
 
-Bei React handelt es sich um eine Javascript Library die Developer unterstützt reaktive User Interfaces anhand von Toolboxes zu bauen. 
+Bei React handelt es sich um eine Javascript Library die Developer unterstützt mit Hilfe von Komponenten und States reaktive User Interfaces anhand von Toolboxes zu bauen.
 
 ## Was ist Next.js?
 
