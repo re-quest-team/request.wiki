@@ -1,5 +1,5 @@
 # 3min Pitch
-## Teil 1
+## Teil 1 (Abtin Darbandy)
 Wart ihr schon mal im Museum?  
 *Schon ziemlich langweilig*  
 Schon mal ein Escaperoom gemacht?  
@@ -19,7 +19,7 @@ re:quest ist ein Open Source Framework zum Erstellen webbasierter "Quests" (im S
 
 Bei der Zielgruppe unterscheiden wir zwischen den Ersteller\*innen und den Spieler\*innen der digitalen Escape Games. Außerschulische Bildungseinrichtungen wie Museen oder Schülerlabore können Quests erstellen und Kindern und Jugendlichen anbieten. Diese können am PC, Laptop, Tablet oder Smartphone interaktiv die Rätsel in den Abenteuern lösen.
 
-## Teil 2
+## Teil 2 (Denis Stocker)
 ### Wie kann re:quest genutzt werden?
 
 re:quest läuft vollständig im Browser. Es ist daher plattformunabhängig und muss nicht als App installiert werden. Sowohl das Erstellen der Quests als auch das Spielen kann mithilfe des React-frameworks Next.js vollständig im Browser geschehen.
@@ -39,7 +39,7 @@ Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Webs
 ## Screencast
 - [Video](https://www.youtube.com/watch?v=yBhsUwXbh7Q)
 
-## Architektur
+## Architektur (Adrian Prawda)
 > Wurde in aufbereiteten Folien präsentiert, hier ist nur eine grobe Auflistung
 Stack:
 - Node JS
@@ -54,7 +54,7 @@ Stack:
   - S3 : File uploader
 - Deployment für die Entwicklung mit Vercel
 
-## Ordnerstruktur
+## Ordnerstruktur (Nikola Pavlovic)
 > Wurde wegen Zeitbeschränkung ausgelassen  
 - Kommen mit dem Setup
   - `pages` : Next.js Pages Ordner, behinhaltet einzelne Seiten die angezeigt werden können, wie auch die API der App
@@ -72,7 +72,7 @@ Stack:
   - `types`: Eigene Typen die in der App verwendet werden
   - `utils` : Helfer Funktionen wie z.B. ein Array randomizer
 
-## Reflexion
+## Reflexion (Thomas Rottenfusser)
 - Was ist für Sie die größte Herausforderung in dem Projekt?
   - Javascript und Typescript lernen  
     `== vs ===`  
