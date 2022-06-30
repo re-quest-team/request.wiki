@@ -40,7 +40,7 @@ Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Webs
 - [Video](https://www.youtube.com/watch?v=yBhsUwXbh7Q)
 
 ## Architektur
-> Wurde in Folien präsentiert
+> Wurde in aufbereiteten Folien präsentiert, hier ist nur eine grobe Auflistung
 Stack:
 - Node JS
   - Next JS : React (based) Framework
@@ -55,7 +55,7 @@ Stack:
 - Deployment für die Entwicklung mit Vercel
 
 ## Ordnerstruktur
-> Wurde wegen Zeitbeschränkung ausgelassen
+> Wurde wegen Zeitbeschränkung ausgelassen  
 - Kommen mit dem Setup
   - `pages` : Next.js Pages Ordner, behinhaltet einzelne Seiten die angezeigt werden können, wie auch die API der App
   - `public` : Alle Datein die über die URL aufrufbar sein sollen, z.B. das favicon der App
