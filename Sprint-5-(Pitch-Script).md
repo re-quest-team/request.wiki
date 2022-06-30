@@ -33,8 +33,6 @@ Next.js ist ein Framework was es sehr einfach macht reaktive und dynamische Webs
 
 ---
 
-Wir haben nicht entschieden was wir benutzen
-
 Stack:
 
 - Node JS
